@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "412500432596",
+    "firebase_url": "https://practicafirebase-cef50-default-rtdb.firebaseio.com",
+    "project_id": "practicafirebase-cef50",
+    "storage_bucket": "practicafirebase-cef50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412500432596:android:8e0107fd3e0bdd0aa50d41",
+        "android_client_info": {
+          "package_name": "com.example.practicafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIWPFjk-5Wix_3U-DChPufsEBvEzwxkK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
